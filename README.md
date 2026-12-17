@@ -24,7 +24,7 @@ The file carries a snapshot of the live database, taken on 17 Dec 2026 at 18:22 
 - 8 shipments and 4 GRNs
 - users, masters and the activity log
 
-The first time the page opens in a browser, the snapshot loads into that browser's storage. After that, every change you make stays in that browser only, and the yellow banner at the top says so.
+The first time the page opens in a browser, the snapshot loads into that browser's storage. After that, every change you make stays in that browser only.
 
 To start again from the snapshot, clear the site data for this page in your browser and reload.
 
