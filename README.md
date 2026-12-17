@@ -12,14 +12,24 @@ A single-page purchase app for Sethi Group's companies. It covers:
 
 ## Run it
 
-Open `index.html` in a browser. It is one self-contained file.
+Open `index.html` in a browser. It is one self-contained file and needs no server.
 
-## Where the data is kept
+## Data
 
-The live version runs as a Claude artifact. There, data is kept in the artifact's shared database.
+The file carries a snapshot of the live database, taken on 17 Dec 2026. It has:
 
-When you open the file outside Claude, it has no shared database. It keeps data only in this browser, and the yellow banner at the top says so. Use **Load sample data** in Settings to try it.
+- 7 companies and 19 branches
+- 45 items and 15 vendors
+- 10 PRs, 5 RFQs and 15 POs
+- 8 shipments and 4 GRNs
+- users, masters and the activity log
+
+The first time the page opens in a browser, the snapshot loads into that browser's storage. After that, every change you make stays in that browser only, and the yellow banner at the top says so.
+
+To start again from the snapshot, clear the site data for this page in your browser and reload.
+
+The live app runs as a Claude artifact. There, all users share one database.
 
 ## Source
 
-This file is the artifact's published page, version `1797510712-1a25` (17 Dec 2026).
+The page is artifact version `1797510712-1a25`. The data was taken from the artifact's database on 17 Dec 2026.
