@@ -16,12 +16,12 @@ Open `index.html` in a browser. It is one self-contained file and needs no serve
 
 ## Data
 
-The file carries a snapshot of the live database, taken on 17 Dec 2026 at 19:24 IST. It has:
+The file carries a snapshot of the live database, taken on 18 Dec 2026 at 12:00 IST. It has:
 
 - 7 companies and 19 branches
-- 45 items and 15 vendors
-- 10 PRs, 5 RFQs and 15 POs
-- 8 shipments and 4 GRNs
+- 46 items and 15 vendors
+- 47 PRs, 9 RFQs and 48 POs
+- 16 shipments and 26 GRNs
 - users, masters and the activity log
 
 The first time the page opens in a browser, the snapshot loads into that browser's storage. After that, every change you make stays in that browser only.
@@ -32,4 +32,4 @@ The live app runs as a Claude artifact. There, all users share one database.
 
 ## Source
 
-The page is artifact version `1797512260-d529`. The data was taken from the artifact's database on 17 Dec 2026, 19:24 IST.
+The page is artifact version `1797575400-8c4b`. The data was taken from the artifact's database on 18 Dec 2026, 12:00 IST.
