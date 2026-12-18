@@ -16,7 +16,7 @@ Open `index.html` in a browser. It is one self-contained file and needs no serve
 
 ## Data
 
-The file carries a snapshot of the live database, taken on 18 Dec 2026 at 12:00 IST. It has:
+The file carries a snapshot of the live database, taken on 18 Dec 2026 at 17:55 IST. It has:
 
 - 7 companies and 19 branches
 - 46 items and 15 vendors
@@ -32,4 +32,4 @@ The live app runs as a Claude artifact. There, all users share one database.
 
 ## Source
 
-The page is artifact version `1797587010-969c`. The data was taken from the artifact's database on 18 Dec 2026, 12:00 IST.
+The page is artifact version `1797587010-969c`. The data was taken from the artifact's database on 18 Dec 2026, 17:55 IST.
