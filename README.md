@@ -32,4 +32,4 @@ The live app runs as a Claude artifact. There, all users share one database.
 
 ## Source
 
-The page is artifact version `1797577035-6889`. The data was taken from the artifact's database on 18 Dec 2026, 12:00 IST.
+The page is artifact version `1797578514-6bcf`. The data was taken from the artifact's database on 18 Dec 2026, 12:00 IST.
